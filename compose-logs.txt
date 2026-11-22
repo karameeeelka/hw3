@@ -1,0 +1,166 @@
+redis-1  | 1:C 22 Nov 2026 14:47:17.689 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+redis-1  | 1:C 22 Nov 2026 14:47:17.689 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+redis-1  | 1:C 22 Nov 2026 14:47:17.689 * Configuration loaded
+redis-1  | 1:M 22 Nov 2026 14:47:17.690 * monotonic clock: POSIX clock_gettime
+redis-1  | 1:M 22 Nov 2026 14:47:17.690 * Running mode=standalone, port=6379.
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * Server initialized
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * Reading RDB base file on AOF loading...
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * Loading RDB produced by version 7.4.12
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * RDB age 133 seconds
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * RDB memory usage when created 0.94 Mb
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * RDB is base AOF
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * Done loading RDB, keys loaded: 0, keys expired: 0.
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * DB loaded from base file appendonly.aof.1.base.rdb: 0.000 seconds
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * DB loaded from incr file appendonly.aof.1.incr.aof: 0.000 seconds
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * DB loaded from append only file: 0.001 seconds
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * Opening AOF incr file appendonly.aof.1.incr.aof on server start
+redis-1  | 1:M 22 Nov 2026 14:47:17.691 * Ready to accept connections tcp
+redis-1  | 1:signal-handler (1795358904) Received SIGTERM scheduling shutdown...
+redis-1  | 1:M 22 Nov 2026 14:48:24.312 * User requested shutdown...
+redis-1  | 1:M 22 Nov 2026 14:48:24.313 * Calling fsync() on the AOF file.
+redis-1  | 1:M 22 Nov 2026 14:48:24.313 * Saving the final RDB snapshot before exiting.
+redis-1  | 1:M 22 Nov 2026 14:48:24.315 * DB saved on disk
+redis-1  | 1:M 22 Nov 2026 14:48:24.315 # Redis is now ready to exit, bye bye...
+redis-1  | 1:C 22 Nov 2026 14:52:55.722 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+redis-1  | 1:C 22 Nov 2026 14:52:55.723 * Redis version=7.4.12, bits=64, commit=00000000, modified=0, pid=1, just started
+redis-1  | 1:C 22 Nov 2026 14:52:55.723 * Configuration loaded
+redis-1  | 1:M 22 Nov 2026 14:52:55.723 * monotonic clock: POSIX clock_gettime
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Running mode=standalone, port=6379.
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Server initialized
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Reading RDB base file on AOF loading...
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Loading RDB produced by version 7.4.12
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * RDB age 471 seconds
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * RDB memory usage when created 0.94 Mb
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * RDB is base AOF
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Done loading RDB, keys loaded: 0, keys expired: 0.
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * DB loaded from base file appendonly.aof.1.base.rdb: 0.000 seconds
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * DB loaded from incr file appendonly.aof.1.incr.aof: 0.000 seconds
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * DB loaded from append only file: 0.000 seconds
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Opening AOF incr file appendonly.aof.1.incr.aof on server start
+redis-1  | 1:M 22 Nov 2026 14:52:55.724 * Ready to accept connections tcp
+app-1    | 2026-11-22 14:47:23,417 listening port=8000 storage=redis
+app-1    | 2026-11-22 14:47:28,356 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:31,589 http 10.254.254.1 "GET / HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:33,445 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:38,536 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:43,629 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:48,717 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:53,804 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:47:58,896 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:03,988 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:09,084 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:14,176 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:19,270 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:24,361 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:29,448 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:34,542 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:39,628 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:44,717 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:49,800 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:54,892 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:48:59,985 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:05,075 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:10,166 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:15,257 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:15,813 http 10.254.254.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:20,349 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:25,441 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:30,536 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:35,627 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:40,716 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:45,806 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:47,841 storage_unavailable: TimeoutError
+app-1    | 2026-11-22 14:49:47,842 http 10.254.254.1 "GET /readyz HTTP/1.1" 503 -
+app-1    | 2026-11-22 14:49:50,897 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:49:55,985 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:01,079 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:06,172 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:11,262 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:16,351 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:21,441 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:26,530 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:31,620 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:36,708 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:41,798 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:46,888 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:51,978 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:50:57,067 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:02,158 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:07,244 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:12,335 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:17,428 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:22,518 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:27,606 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:32,696 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:37,789 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:42,889 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:47,979 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:53,072 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:51:57,401 storage_unavailable: TimeoutError
+app-1    | 2026-11-22 14:51:57,401 http 10.254.254.1 "POST /increment HTTP/1.1" 503 -
+app-1    | 2026-11-22 14:51:58,164 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:03,255 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:08,348 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:13,435 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:18,527 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:23,614 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:28,706 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:33,800 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:38,885 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:43,976 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:49,069 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:54,173 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:52:59,267 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:04,363 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:09,454 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:14,527 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:19,620 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:24,711 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:28,990 http 10.254.254.1 "GET / HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:29,799 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:34,889 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:39,982 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:45,067 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:50,155 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:53:55,246 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:00,335 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:05,420 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:10,507 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:15,598 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:20,691 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:25,781 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:30,870 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:35,962 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:41,053 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:46,145 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:51,237 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:54:56,328 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:01,419 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:06,504 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:11,595 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:16,684 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:21,773 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:26,860 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:31,953 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:37,045 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:42,137 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:47,228 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:52,319 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:55:57,402 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:02,492 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:07,582 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:12,673 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:17,764 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:22,856 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:27,942 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:33,032 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:38,120 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:43,209 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:48,301 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:53,392 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:56:58,484 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:57:03,576 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:57:08,667 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:57:13,757 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:57:18,849 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
+app-1    | 2026-11-22 14:57:23,938 http 127.0.0.1 "GET /healthz HTTP/1.1" 200 -
